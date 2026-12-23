@@ -1,0 +1,96 @@
+{
+ "scrapbook": {
+  "look": "instant photos taped into a scrapbook, with handwritten notes.",
+  "title": "Film scrapbook recap",
+  "unit": "pages (3 to 8)",
+  "blurb": "Instant photos drop on the page, develop, get taped down and written on",
+  "guide": {
+   "pages": "3 to 8. Each needs title (18 letters) and 1 to 3 photos. stamp is optional (16), such as a date.",
+   "note": "Each photo can have a note of at most 22 letters.",
+   "title": "Optional, 24 letters. Without it: NAME's scrapbook.",
+   "ending": "Optional text (16) and note (20)."
+  }
+ },
+ "newspaper": {
+  "look": "newspaper front pages about me, with headlines.",
+  "title": "Newspaper recap",
+  "unit": "front pages (3 to 8)",
+  "blurb": "A front page for every chapter, with headlines, dot-printed photos and red stamps",
+  "guide": {
+   "opening": "headline (34), and optional caption (48) and story (260) are written at the top level.",
+   "pages": "3 to 8. Each needs date (22), headline (34), story (260) and 1 to 3 photos. caption (48) and seal (12) are optional.",
+   "story": "Made-up newspaper humour is welcome, but every date, place and number must be true.",
+   "ending": "Optional headline (24), caption (48), seal (12) and photo."
+  }
+ },
+ "travel-map": {
+  "look": "a drawn map with a dotted trail from stop to stop.",
+  "title": "Travel map recap",
+  "unit": "stops (3 to 8)",
+  "blurb": "The camera follows a dotted trail across a drawn map, with your photos at each stop",
+  "guide": {
+   "pages": "3 to 8 stops. Each needs name (16), when (14) and 1 to 2 photos. note (30) is optional. The map is a drawing, not real geography, so place names may be playful.",
+   "title": "Optional title (26) and subtitle (30).",
+   "cover": "Photo of just me: I am cut out and walk the map.",
+   "ending": "Optional text (22) and note (20)."
+  }
+ },
+ "magazine": {
+  "look": "glossy magazine covers with me on them.",
+  "title": "Magazine covers recap",
+  "unit": "covers (3 to 7)",
+  "blurb": "A new glossy cover for every chapter, with you standing in front of the title",
+  "guide": {
+   "pages": "3 to 7 covers. Each needs when (16), issue (20), line (22) and 1 photo. sub (32) is optional. A photo of just me is cut out; any other photo fills the cover.",
+   "opening": "Optional line (22) and sub (32) at the top level.",
+   "ending": "Optional issue, when, line, sub and photo."
+  }
+ },
+ "movie-trailer": {
+  "look": "a very serious film trailer about my funny year.",
+  "title": "Movie trailer recap",
+  "unit": "scenes (3 to 6)",
+  "blurb": "Serious title cards, slow shots, fast cuts and your name in gold",
+  "guide": {
+   "pages": "3 to 6. Each needs card (20 letters, shown alone on black) and 1 to 2 photos. caption (18) is optional. Read in order, the cards make one dramatic sentence.",
+   "card": "Optional first card at the top level (18).",
+   "ending": "Optional tagline (28) and note (20)."
+  }
+ },
+ "camcorder": {
+  "look": "an old home video tape.",
+  "title": "Camcorder tape recap",
+  "unit": "clips (4 to 10)",
+  "blurb": "An old home tape with shaky hands, zooms, date stamps and a rewind",
+  "guide": {
+   "pages": "4 to 10 clips. Each needs date (14), message (26) and 1 photo. Use only true dates.",
+   "label": "Optional words on the first screen (24).",
+   "ending": "Optional text (18) and note (26)."
+  }
+ },
+ "passport": {
+  "look": "a made-up travel book with tickets and ink stamps.",
+  "title": "Passport stamps recap",
+  "unit": "trips (3 to 6)",
+  "blurb": "A made-up travel book with tickets that tear and stamps that thump",
+  "guide": {
+   "facts": "2 to 4 playful pairs about me: name (10) and value (16).",
+   "pages": "3 to 6 trips. Each needs from (12), to (12), when (12), seat (14), stamp (12) and exactly 2 photos. stamp2 (14) is optional.",
+   "airline": "Optional (18). Without it: NAME Air. Do not use the name of a real airline.",
+   "ending": "Optional note (20) and stamp (12)."
+  }
+ },
+ "comic-book": {
+  "look": "a comic book with me as the hero.",
+  "title": "Comic book recap",
+  "unit": "comic pages (3 to 6)",
+  "blurb": "Panels slam in with captions, speech bubbles and POW bursts",
+  "guide": {
+   "pages": "3 to 6. Each needs 1 to 3 photos, one for each panel.",
+   "panel words": "Each photo can have caption (24), say (22, a speech bubble) and pow (8). Never put words in the mouth of anyone but me.",
+   "cover": "Photo of just me: I am cut out for the comic cover.",
+   "series": "Optional line above my name (24).",
+   "ending": "Optional text (12), note (30) and shout (10)."
+  }
+ }
+}

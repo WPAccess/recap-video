@@ -1,0 +1,57 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-portrait.png",
+ "pages": [
+  {
+   "date": "January",
+   "message": "Is this thing on?",
+   "photos": [
+    "trip-january.jpg"
+   ]
+  },
+  {
+   "date": "April",
+   "message": "Zoom in on the beach",
+   "photos": [
+    "trip-april.jpg"
+   ]
+  },
+  {
+   "date": "Dinner",
+   "message": "That is my pizza",
+   "photos": [
+    "food-06.jpg"
+   ]
+  },
+  {
+   "date": "July",
+   "message": "Look at all the lights",
+   "photos": [
+    "trip-july.jpg"
+   ]
+  },
+  {
+   "date": "October",
+   "message": "Hold still, sun",
+   "photos": [
+    "trip-october.jpg"
+   ]
+  },
+  {
+   "date": "All year",
+   "message": "Camera found a book",
+   "photos": [
+    "book-2.jpg"
+   ]
+  },
+  {
+   "date": "December",
+   "message": "Low battery",
+   "photos": [
+    "me-jumping.png"
+   ]
+  }
+ ],
+ "ending": {}
+}

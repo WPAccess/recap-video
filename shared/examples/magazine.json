@@ -1,0 +1,55 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-portrait.png",
+ "line": "One big year",
+ "sub": "Every page is about one person",
+ "pages": [
+  {
+   "when": "January",
+   "issue": "The Cold Issue",
+   "line": "Is that a nose?",
+   "sub": "We looked. We are not sure.",
+   "photos": [
+    "trip-january.jpg"
+   ]
+  },
+  {
+   "when": "Dinner",
+   "issue": "The Pizza Issue",
+   "line": "Gone in 4 minutes",
+   "sub": "A love story with cheese",
+   "photos": [
+    "food-06.jpg"
+   ]
+  },
+  {
+   "when": "Spring",
+   "issue": "The Running Issue",
+   "line": "Why walk?",
+   "sub": "One person leaves the floor",
+   "photos": [
+    "me-running.png"
+   ]
+  },
+  {
+   "when": "July",
+   "issue": "The City Issue",
+   "line": "Up all night",
+   "sub": "The windows were on too",
+   "photos": [
+    "trip-july.jpg"
+   ]
+  },
+  {
+   "when": "October",
+   "issue": "The Sunset Issue",
+   "line": "Very orange",
+   "sub": "We checked twice",
+   "photos": [
+    "trip-october.jpg"
+   ]
+  }
+ ],
+ "ending": {}
+}

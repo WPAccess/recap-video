@@ -1,0 +1,39 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-jumping.png",
+ "card": "This year",
+ "pages": [
+  {
+   "card": "One person",
+   "photos": [
+    "trip-january.jpg"
+   ]
+  },
+  {
+   "card": "left the sofa",
+   "photos": [
+    "trip-april.jpg",
+    "trip-july.jpg"
+   ]
+  },
+  {
+   "card": "for one reason",
+   "caption": "Pizza.",
+   "photos": [
+    "food-06.jpg"
+   ]
+  },
+  {
+   "card": "Nothing could stop",
+   "photos": [
+    "me-running.png",
+    "trip-october.jpg"
+   ]
+  }
+ ],
+ "ending": {
+  "tagline": "Based on a true lunch",
+  "note": "See you in 2027"
+ }
+}

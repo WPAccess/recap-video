@@ -1,0 +1,70 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-portrait.png",
+ "facts": [
+  [
+   "Job",
+   "Going out"
+  ],
+  [
+   "Fears",
+   "Sitting still"
+  ],
+  [
+   "Weakness",
+   "Pizza"
+  ]
+ ],
+ "pages": [
+  {
+   "from": "Sofa",
+   "to": "Snow",
+   "when": "January",
+   "seat": "By the fire",
+   "stamp": "Cold",
+   "stamp2": "Nose lost",
+   "photos": [
+    "trip-january.jpg",
+    "food-02.jpg"
+   ]
+  },
+  {
+   "from": "Desk",
+   "to": "Beach",
+   "when": "April",
+   "seat": "Towel",
+   "stamp": "Sandy",
+   "stamp2": "No emails",
+   "photos": [
+    "trip-april.jpg",
+    "me-running.png"
+   ]
+  },
+  {
+   "from": "Bed",
+   "to": "City",
+   "when": "July",
+   "seat": "Window",
+   "stamp": "Awake",
+   "stamp2": "Too late",
+   "photos": [
+    "trip-july.jpg",
+    "food-06.jpg"
+   ]
+  },
+  {
+   "from": "Kitchen",
+   "to": "Coast",
+   "when": "October",
+   "seat": "Front row",
+   "stamp": "Orange",
+   "stamp2": "Worth it",
+   "photos": [
+    "trip-october.jpg",
+    "food-09.jpg"
+   ]
+  }
+ ],
+ "ending": {}
+}

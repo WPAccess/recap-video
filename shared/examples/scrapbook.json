@@ -1,0 +1,76 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-jumping.png",
+ "pages": [
+  {
+   "title": "January",
+   "photos": [
+    {
+     "photo": "trip-january.jpg",
+     "note": "very cold nose"
+    },
+    {
+     "photo": "food-01.jpg",
+     "note": "warm soup, sort of"
+    }
+   ],
+   "stamp": "Trip one"
+  },
+  {
+   "title": "April",
+   "photos": [
+    {
+     "photo": "trip-april.jpg",
+     "note": "salt in my hair"
+    }
+   ]
+  },
+  {
+   "title": "Books",
+   "photos": [
+    {
+     "photo": "book-1.jpg"
+    },
+    {
+     "photo": "book-2.jpg"
+    },
+    {
+     "photo": "book-3.jpg",
+     "note": "I cried a bit"
+    }
+   ],
+   "stamp": "6 books"
+  },
+  {
+   "title": "July",
+   "photos": [
+    {
+     "photo": "trip-july.jpg",
+     "note": "city lights"
+    },
+    {
+     "photo": "food-06.jpg",
+     "note": "dinner at midnight"
+    }
+   ]
+  },
+  {
+   "title": "October",
+   "photos": [
+    {
+     "photo": "trip-october.jpg",
+     "note": "so orange"
+    },
+    {
+     "photo": "me-running.png",
+     "note": "I ran. Honest."
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "text": "What a year.",
+  "note": "See you in 2027"
+ }
+}

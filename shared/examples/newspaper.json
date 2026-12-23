@@ -1,0 +1,57 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-jumping.png",
+ "headline": "Local person has quite a year",
+ "caption": "Maya, off the ground for once.",
+ "story": "Trips were taken, books were finished and a great deal of food was looked at with interest. Our reporters followed along all year and are now quite tired. The full story is inside, with pictures.",
+ "pages": [
+  {
+   "date": "January 2026",
+   "headline": "Very cold person seen on hill",
+   "photos": [
+    "trip-january.jpg"
+   ],
+   "caption": "The hill made no comment.",
+   "story": "Witnesses say only the nose could be seen, and even that is not certain. A warm drink was promised afterwards. The mountain stayed where it was and declined to answer questions.",
+   "seal": "Chilly"
+  },
+  {
+   "date": "Dinner time",
+   "headline": "Pizza wins again",
+   "photos": [
+    "food-06.jpg",
+    "food-09.jpg"
+   ],
+   "caption": "The winners, shortly before the end.",
+   "story": "Salad was invited but did not attend. The judge, a person with a fork, asked for another slice and then another. A rematch is planned for next week and the week after that."
+  },
+  {
+   "date": "All year",
+   "headline": "Six books found finished",
+   "photos": [
+    "book-1.jpg",
+    "book-2.jpg",
+    "book-3.jpg"
+   ],
+   "caption": "Some had very good endings.",
+   "story": "Neighbours report long silences and the turning of pages. The bookshelf is asking for help. A library card was seen looking pleased with itself.",
+   "seal": "6 books"
+  },
+  {
+   "date": "October 2026",
+   "headline": "Sunset blamed for late arrival",
+   "photos": [
+    "trip-october.jpg"
+   ],
+   "caption": "It was very orange.",
+   "story": "Our source stopped to look and did not move for some time. Friends waited. Dinner waited. The sun went down anyway, as it usually does, and everybody agreed it had been worth it."
+  }
+ ],
+ "ending": {
+  "headline": "See you in 2027",
+  "caption": "Our person, already thinking about lunch.",
+  "photo": "me-portrait.png",
+  "seal": "The end"
+ }
+}

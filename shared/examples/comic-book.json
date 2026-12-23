@@ -1,0 +1,65 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-jumping.png",
+ "pages": [
+  {
+   "photos": [
+    {
+     "photo": "trip-january.jpg",
+     "caption": "January. Cold.",
+     "say": "I can feel my nose!"
+    },
+    {
+     "photo": "food-01.jpg",
+     "pow": "Slurp!"
+    }
+   ]
+  },
+  {
+   "photos": [
+    {
+     "photo": "food-06.jpg",
+     "caption": "Then, danger."
+    },
+    {
+     "photo": "food-09.jpg",
+     "pow": "Chomp!"
+    },
+    {
+     "photo": "food-11.jpg",
+     "say": "I will handle this."
+    }
+   ]
+  },
+  {
+   "photos": [
+    {
+     "photo": "me-running.png",
+     "caption": "Spring.",
+     "pow": "Zoom!"
+    },
+    {
+     "photo": "trip-july.jpg",
+     "say": "Lunch?"
+    }
+   ]
+  },
+  {
+   "photos": [
+    {
+     "photo": "trip-october.jpg",
+     "caption": "October.",
+     "pow": "Wow!"
+    },
+    {
+     "photo": "book-3.jpg",
+     "say": "One more page."
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "note": "Hungry again already."
+ }
+}

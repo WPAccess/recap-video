@@ -1,0 +1,54 @@
+{
+ "name": "Maya",
+ "year": 2026,
+ "cover": "me-jumping.png",
+ "pages": [
+  {
+   "name": "Snow Hill",
+   "when": "January",
+   "note": "very cold nose",
+   "photos": [
+    "trip-january.jpg"
+   ]
+  },
+  {
+   "name": "Sunny Bay",
+   "when": "April",
+   "note": "stayed for seconds",
+   "photos": [
+    "trip-april.jpg",
+    "food-02.jpg"
+   ]
+  },
+  {
+   "name": "Night City",
+   "when": "July",
+   "note": "slept very little",
+   "photos": [
+    "trip-july.jpg",
+    "food-06.jpg"
+   ]
+  },
+  {
+   "name": "Orange Coast",
+   "when": "October",
+   "note": "watched it go down",
+   "photos": [
+    "trip-october.jpg"
+   ]
+  },
+  {
+   "name": "Book Corner",
+   "when": "All year",
+   "note": "6 books, no walking",
+   "photos": [
+    "book-1.jpg",
+    "book-4.jpg"
+   ]
+  }
+ ],
+ "ending": {
+  "text": "5 stops, 1 legend",
+  "note": "See you in 2027"
+ }
+}
