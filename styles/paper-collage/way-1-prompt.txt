@@ -1,0 +1,45 @@
+Make a vertical paper-collage video of my year from the photos in the folder "photos" next to you.
+
+"photos" has one folder per month (January, February and so on; short names are fine). Some months may be empty or missing: leave those out, and never fill them with another month's photos. Only read my originals. Never move, change or delete them, and do not upload them to any other website or service.
+
+WORK IN TWO STEPS
+
+Step 1: plan, then stop.
+- Check what this computer has: Node, Python 3, and on a Mac the Swift compiler (swiftc). Tell me in plain words if something is missing and how to install it.
+- Make small copies (longest side 2000 px, turned the right way up, HEIC converted to JPG, location data removed) in a folder called "work". For video clips, take one good still.
+- Make numbered contact sheets and look at them.
+- Skip documents, screens, tickets, number plates, readable race numbers, QR codes and blurry shots. List any photo that shows other people or children, so I can decide.
+- Show me a short plan: for each month, the photos you will use, one simple visual idea, the paper colour and a short caption. The idea should come from the photos: plates of food as weights on a barbell, mountains rising behind a climber, medals seen through binoculars. Do not invent facts, places or numbers about my life. If you are guessing something, ask.
+- Then stop and wait until I say "go".
+
+Step 2: after I say "go", build it, check it, and render it to recap.mp4.
+
+THE LOOK
+- 1080 x 1920, 30 frames a second. Roughly 3 seconds a month, plus a 4 second opening and a 5 second ending.
+- Each month is a new sheet of flat coloured paper with a torn cream edge, pulled over the last one. Use strong colours and never the same one twice in a row: orange #E4512B, blue #2346C7, mustard #EDB02C, red #CF2F27, purple #4C2C82, teal #0F8A82, pink #F2A3A0, green #1F6045. Cream is #F7EEDA and ink is #17130F.
+- People and objects are cut out of the photos and printed as black-and-white halftone dots, with a cream sticker edge about 9 px wide and a soft paper shadow. Food, medals and other small objects may stay in colour, printed with the same dots.
+- Landscapes become torn strips of halftone paper.
+- Month names are ransom-note letters: every letter on its own scrap of paper, with mixed fonts, mixed colours and small tilts. Put the month near the top and a typewriter caption on a cream strip just below it.
+- Add simple paper shapes behind the main person: a circle, a sunburst, clouds, a poster frame.
+- One big idea per month. The main person or object should fill at least half the height of the screen. Layer the pieces so they overlap; do not lay them out in a grid.
+- Opening: calendar pages flick from JAN to DEC, then the year lands in big paper numbers with my best portrait. Ending: many of the cut-outs gather in one crowd, with a "see you next year" line.
+
+THE MOVEMENT
+- Stop-motion feel: move everything in steps of 3 frames (10 pictures a second), never smoothly.
+- Pieces slide or pop in one after another, go slightly too far, then settle. Held pieces wobble by about one degree.
+- One beat is 12 frames (150 beats a minute). New scenes and new pieces land on a beat or half beat.
+- Never show an empty sheet. The first big piece arrives together with the new paper, and the main person or object is in place within half a second.
+
+HOW TO BUILD IT
+- Use Remotion (React) for the video, and Python with Pillow, NumPy and SciPy in a local virtual environment for the pictures and sound. Keep everything inside this folder. For any ffmpeg work use "npx remotion ffmpeg", so nothing extra is needed.
+- Cutting out on a Mac (macOS 14 or newer): write a small Swift command-line tool using Apple's Vision framework. Run VNGenerateForegroundInstanceMaskRequest and VNGeneratePersonInstanceMaskRequest on each picture, and save one mask per subject at full picture size with generateScaledMaskForImage(forInstances:from:). It works offline. On Windows or Linux use the Python package rembg instead.
+- Look at every mask on a contact sheet before using it. Drop crumbs smaller than 6% of the main shape and fill holes in people. If a cut-out is bad (missing head, stuck background), use another mask or another photo.
+- Halftone: turn the picture grey and stretch the contrast. Subtract a wide blur (sigma 60) to even out the light, then add contrast back. Make a dot screen from two crossed cosine waves at 45 degrees with cells about 7.5 px wide, compare the picture with the screen using a soft edge, and mix about 60% dots with 40% of the plain grey so faces stay easy to recognise. Scale each cut-out to its final size before adding the dots.
+- Load only the images a scene needs, and save cut-outs as WebP.
+- Sound: write the music in Python with NumPy, with no samples and no downloaded songs. Use a kick drum, clap, hi-hat, a bass note and a plucked tune over four chords (A minor, F, C, G) at 150 beats a minute. Add a paper rip on every scene change and a small scissor snip when pieces land. Keep the peak below -1 dB and fade out at the end.
+
+CHECK BEFORE YOU SAY IT IS DONE
+- Render one still from half a second into every scene, one from the middle and one from the end, put them on a sheet and look at them. Fix cropped heads, covered faces, captions over faces, letters running off the screen, empty-looking scenes, and pieces of one scene showing in another.
+- Keep important things out of the bottom 350 px and the top 200 px, where Instagram puts its own buttons.
+- Render the full video with low concurrency so the computer stays usable. Confirm that it is 1080 x 1920, has sound and has no black frames.
+- Tell me the file name, the length, which photos you used and anything you are unsure about.

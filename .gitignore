@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+# Personal photos and finished videos never belong here
+photos/
+photos.zip
+photos.jpg
+work/
+*.mp4
+*.wav
