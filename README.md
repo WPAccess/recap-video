@@ -1,14 +1,19 @@
-# Turn your year into a paper collage video
+# Turn your year into a video
 
-Your own photos, cut out and printed on paper, with music. By [WPAccess](https://www.instagram.com/wpaccess/).
+Your own photos, turned into a short vertical video with music. Pick a style, download it and follow the guide. By [WPAccess](https://www.instagram.com/wpaccess/).
+
+| Style | What you get | Download |
+|---|---|---|
+| [Paper collage](#paper-collage) | You and your year, cut out of paper, month by month | [⬇ paper-collage.zip](downloads/paper-collage.zip?raw=true) |
+| [Year in numbers](#year-in-numbers) | One big number after another, in bright colours | [⬇ year-in-numbers.zip](downloads/year-in-numbers.zip?raw=true) |
+
+Unzip the file and open **guide.pdf** first. It takes you through every step.
+
+**Your photos:** every way sends your photos to an AI company. Free apps may use what you upload to train their AI, so check the data settings first. Leave out anything private.
+
+## Paper collage
 
 <img src="media/cover.jpg" width="280" alt="A January scene from the video: a person in ski goggles, cut out of paper, in front of a paper mountain">
-
-## [⬇ Download everything (one zip)](downloads/paper-collage.zip?raw=true)
-
-Unzip it and open **guide.pdf** first. It takes you through every step.
-
-## Pick your way
 
 | | Way 1: Claude Code | Way 2: free tools |
 |---|---|---|
@@ -26,18 +31,26 @@ Unzip it and open **guide.pdf** first. It takes you through every step.
 
 **What I tested:** Way 1 on one Mac. Way 2 on ChatGPT Go, where the last two tests took 4 to 6 minutes. I have not tested the ChatGPT Free plan or the Claude app. On a free plan you may hit a limit and have to carry on later.
 
-**Your photos:** both ways send your photos to an AI company. Free apps may use what you upload to train their AI, so check the data settings first. Leave out anything private.
+## Year in numbers
+
+<img src="media/year-in-numbers.jpg" width="560" alt="Three scenes from the sample video: a drawn person jumping under 2026, the number 214 over a wall of pictures, and the number 6 next to a pile of books">
+
+The person and pictures in this sample are made up.
+
+1. Write down three to six true numbers from your year, such as trips, books or races.
+2. Choose 10 to 25 photos. For a chat app, put them in one zip file. For Claude Code, put them in a folder called `photos` next to `recap-numbers.json`.
+3. Give the AI [recap-numbers.json](styles/year-in-numbers/recap-numbers.json) and your photos.
+4. Send the text from [start-message.txt](styles/year-in-numbers/start-message.txt), with your name and numbers filled in.
+5. Check the plan, then say "go".
+
+You need Claude Code, or a chat app that can run Python and handle files. The same program makes the video in both.
+
+**What I tested:** the program on one Mac, with sample pictures and with real photos. I have not tested this style in ChatGPT or another chat app yet.
 
 ## Something went wrong?
 
-Look at the last two pages of the [guide](styles/paper-collage/guide.pdf). Still stuck? Open an issue here and paste what the AI told you. Issues are public, so don't add your photos.
-
-## Styles
-
-| Style | Folder |
-|---|---|
-| Paper collage | [styles/paper-collage](styles/paper-collage) |
+Look at the last pages of the guide for your style: [paper collage](styles/paper-collage/guide.pdf) or [year in numbers](styles/year-in-numbers/guide.pdf). Still stuck? Open an issue here and paste what the AI told you. Issues are public, so don't add your photos.
 
 ## Licence
 
-[MIT](LICENSE): use it and change it, and keep the credit. The cover picture is a photo of me, so it is not included in that licence. The person finder in Way 2 is Google's MediaPipe Selfie Segmentation model, under its own [Apache 2.0 licence](styles/paper-collage/source/person-finder-LICENSE.txt).
+[MIT](LICENSE): use it and change it, and keep the credit. The paper collage cover picture is a photo of me, so it is not included in that licence. The person finder is Google's MediaPipe Selfie Segmentation model, under its own [Apache 2.0 licence](styles/paper-collage/source/person-finder-LICENSE.txt). The fonts in year in numbers are [Anton](styles/year-in-numbers/source/font-big-LICENSE.txt) and [Archivo Black](styles/year-in-numbers/source/font-small-LICENSE.txt), under the SIL Open Font License.

@@ -1,0 +1,13 @@
+{
+ "name": "Maya", "year": 2026, "cover": "me-jumping.png",
+ "scenes": [
+  {"type": "count", "number": 214, "label": "photos this year", "photos": ["trip-january.jpg", "food-01.jpg", "book-1.jpg", "trip-april.jpg", "food-02.jpg", "book-2.jpg", "food-03.jpg", "trip-july.jpg", "book-3.jpg", "food-04.jpg", "book-4.jpg", "trip-october.jpg"]},
+  {"type": "places", "label": "trips", "items": [{"photo": "trip-january.jpg", "tag": "January"}, {"photo": "trip-april.jpg", "tag": "April"}, {"photo": "trip-july.jpg", "tag": "July"}, {"photo": "trip-october.jpg", "tag": "October"}]},
+  {"type": "pile", "label": "books read", "items": [{"photo": "book-1.jpg", "tag": "February"}, {"photo": "book-2.jpg", "tag": "March"}, {"photo": "book-3.jpg", "tag": "May"}, {"photo": "book-4.jpg", "tag": "June"}, {"photo": "book-5.jpg", "tag": "August"}, {"photo": "book-6.jpg", "tag": "November"}]},
+  {"type": "person", "number": 2, "label": "half marathons", "note": "One was in the rain", "photo": "me-running.png"},
+  {"type": "change", "label": "5K time", "before": {"value": "34:10", "tag": "March"}, "after": {"value": "28:45", "tag": "October"}, "result": "5 min 25 s faster", "photo": "me-portrait.png"},
+  {"type": "grid", "label": "photos of food", "photos": ["food-01.jpg", "food-02.jpg", "food-03.jpg", "food-04.jpg", "food-05.jpg", "food-06.jpg", "food-07.jpg", "food-08.jpg", "food-09.jpg", "food-10.jpg", "food-11.jpg", "food-12.jpg"], "highlight": ["food-01.jpg", "food-04.jpg", "food-06.jpg", "food-09.jpg", "food-11.jpg"], "highlight_label": "were pizza"},
+  {"type": "plain", "number": 0, "label": "salads", "note": "Maybe next year"}
+ ],
+ "ending": {"number": 1, "label": "very happy me", "note": "See you in 2027", "photo": "me-portrait.png"}
+}
