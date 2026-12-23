@@ -6,6 +6,7 @@ Your own photos, turned into a short vertical video with music. Pick a style, do
 |---|---|---|
 | [Paper collage](#paper-collage) | You and your year, cut out of paper, month by month | [⬇ paper-collage.zip](downloads/paper-collage.zip?raw=true) |
 | [Year in numbers](#year-in-numbers) | One big number after another, in bright colours | [⬇ year-in-numbers.zip](downloads/year-in-numbers.zip?raw=true) |
+| [Retro game](#retro-game) | You as the player in an old console game, with a boss fight | [⬇ retro-game.zip](downloads/retro-game.zip?raw=true) |
 
 Unzip the file and open **guide.pdf** first. It takes you through every step.
 
@@ -47,10 +48,26 @@ You need Claude Code, or a chat app that can run Python and handle files. The sa
 
 **What I tested:** the program on one Mac, with sample pictures and with real photos. I have not tested this style in ChatGPT or another chat app yet.
 
+## Retro game
+
+<img src="media/retro-game.jpg" width="560" alt="Three scenes from the sample video: a drawn person running past travel pictures, a fight with an angry pizza, and six books collected as prizes">
+
+The person and pictures in this sample are made up. You get a video to watch and share, not a game to play.
+
+1. Think of four or five levels, such as a run past your trips, a food level and a boss. The boss can be anything small you had to beat, such as your inbox.
+2. Choose 8 to 25 photos, with at least one of just you from head to feet. For a chat app, put them in one zip file. For Claude Code, put them in a folder called `photos` next to `recap-game.json`.
+3. Give the AI [recap-game.json](styles/retro-game/recap-game.json) and your photos.
+4. Send the text from [start-message.txt](styles/retro-game/start-message.txt), with the lines at the end filled in.
+5. Check the plan, then say "go".
+
+You need Claude Code, or a chat app that can run Python and handle files. The same program makes the video in both.
+
+**What I tested:** the program on one Mac, with sample pictures and with real photos. I have not tested this style in ChatGPT or another chat app yet.
+
 ## Something went wrong?
 
-Look at the last pages of the guide for your style: [paper collage](styles/paper-collage/guide.pdf) or [year in numbers](styles/year-in-numbers/guide.pdf). Still stuck? Open an issue here and paste what the AI told you. Issues are public, so don't add your photos.
+Look at the last pages of the guide for your style: [paper collage](styles/paper-collage/guide.pdf), [year in numbers](styles/year-in-numbers/guide.pdf) or [retro game](styles/retro-game/guide.pdf). Still stuck? Open an issue here and paste what the AI told you. Issues are public, so don't add your photos.
 
 ## Licence
 
-[MIT](LICENSE): use it and change it, and keep the credit. The paper collage cover picture is a photo of me, so it is not included in that licence. The person finder is Google's MediaPipe Selfie Segmentation model, under its own [Apache 2.0 licence](styles/paper-collage/source/person-finder-LICENSE.txt). The fonts in year in numbers are [Anton](styles/year-in-numbers/source/font-big-LICENSE.txt) and [Archivo Black](styles/year-in-numbers/source/font-small-LICENSE.txt), under the SIL Open Font License.
+[MIT](LICENSE): use it and change it, and keep the credit. The paper collage cover picture is a photo of me, so it is not included in that licence. The person finder is Google's MediaPipe Selfie Segmentation model, under its own [Apache 2.0 licence](styles/paper-collage/source/person-finder-LICENSE.txt). The fonts in year in numbers are [Anton](styles/year-in-numbers/source/font-big-LICENSE.txt) and [Archivo Black](styles/year-in-numbers/source/font-small-LICENSE.txt), under the SIL Open Font License. The letters in retro game are drawn by its own program.

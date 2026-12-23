@@ -1,0 +1,10 @@
+{
+ "name": "Maya", "year": 2026, "cover": "me-running.png",
+ "scenes": [
+  {"type": "run", "text": "Jump over the alarm clock", "obstacle": "alarm", "collect": "star", "place": "day", "signs": [{"photo": "trip-january.jpg", "tag": "January"}, {"photo": "trip-april.jpg", "tag": "April"}, {"photo": "trip-july.jpg", "tag": "July"}, {"photo": "trip-october.jpg", "tag": "October"}]},
+  {"type": "catch", "text": "Eat the evidence", "word": "YUM", "photo": "me-portrait.png", "photos": ["food-01.jpg", "food-02.jpg", "food-03.jpg", "food-04.jpg", "food-05.jpg", "food-07.jpg", "food-09.jpg"]},
+  {"type": "boss", "name": "Last slice", "boss": "food-06.jpg", "line": "It looks tasty", "moves": ["Fork!", "Hot sauce!", "Big bite!"], "win": "But now you are very full"},
+  {"type": "trophies", "label": "Books finished", "number": 6, "icon": "book", "photo": "me-portrait.png"}
+ ],
+ "ending": {"text": "Year clear!", "stats": [["Books", 6], ["Trips", 4], ["Salads", "???"]], "note": "See you in 2027", "photo": "me-portrait.png"}
+}

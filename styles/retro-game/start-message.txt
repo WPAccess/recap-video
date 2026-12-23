@@ -1,0 +1,5 @@
+Open recap-game.json with Python, read its "instructions" and follow them exactly. My photos are attached, or in the folder "photos" next to that file. Start with step 1. The video must be made by running the program inside the JSON file, not by an image or video generator.
+
+My name: 
+Things I did this year (only true ones): 
+Something small I had to beat this year: 
